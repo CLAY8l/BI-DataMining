@@ -1,0 +1,7 @@
+﻿id_categorie,nom_cat,description
+1,Congé maladie,Absence justifiée pour raison médicale.
+2,Congé annuel,Congé payé accordé annuellement au salarié.
+3,Congé maternité,Congé accordé à une employée à l'occasion d'une naissance.
+4,Formation,Absence liée à une formation professionnelle.
+5,Absence exceptionnelle,Absence autorisée pour un événement exceptionnel.
+6,Congé sans solde,Congé accordé sans rémunération.
