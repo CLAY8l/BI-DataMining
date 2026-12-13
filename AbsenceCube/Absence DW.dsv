@@ -1,0 +1,215 @@
+﻿<DataSourceView xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="ff26d252-3bcc-408e-849e-ac9c13ed8c2f" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Absence DW</ID>
+  <Name>Absence DW</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:CurrentLayout</Name>
+      <Value>_ALL_TABLES_</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:SchemaRestriction</Name>
+      <Value></Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:RetrieveRelationships</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:Layouts</Name>
+      <Value>
+        <Layouts xmlns="">
+          <Diagram>
+            <Name>_ALL_TABLES_</Name>
+            <DiagramLayout />
+            <ShowRelationshipNames>False</ShowRelationshipNames>
+            <UseDiagramDefaultLayout>True</UseDiagramDefaultLayout>
+            <DiagramViewPortLeft>0</DiagramViewPortLeft>
+            <DiagramViewPortTop>0</DiagramViewPortTop>
+            <DiagramBoundingLeft>0</DiagramBoundingLeft>
+            <DiagramBoundingTop>0</DiagramBoundingTop>
+            <DiagramZoom>100</DiagramZoom>
+          </Diagram>
+        </Layouts>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <DataSourceID>Absence DW</DataSourceID>
+  <Schema>
+    <xs:schema id="Absence_x0020_DW" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop">
+      <xs:element name="Absence_x0020_DW" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:design-time-name="c087611a-1b05-4bb8-b422-663bd8bfab56">
+        <xs:complexType>
+          <xs:choice minOccurs="0" maxOccurs="unbounded">
+            <xs:element name="dbo_Dim_Categorie" msprop:DbTableName="Dim_Categorie" msprop:FriendlyName="Dim_Categorie" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="39d69211-543b-41e8-80f2-03a9063a5e5e">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="id_categorie" msprop:FriendlyName="id_categorie" msprop:DbColumnName="id_categorie" msprop:design-time-name="866ca231-3cc7-419c-99d7-52be93db3e23" type="xs:int" />
+                  <xs:element name="nom_cat" msprop:FriendlyName="nom_cat" msprop:DbColumnName="nom_cat" msprop:design-time-name="fb7fb457-0381-452a-a6c0-3f8bfcabc801" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="description" msprop:FriendlyName="description" msprop:DbColumnName="description" msprop:design-time-name="c52d0096-a9c7-4dcd-88b1-ea79c7869186" type="xs:string" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Dim_Date" msprop:DbTableName="Dim_Date" msprop:FriendlyName="Dim_Date" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="e70370e8-89ff-4c54-b9d0-41f5e87e7c0e">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="id_date" msprop:FriendlyName="id_date" msprop:DbColumnName="id_date" msprop:design-time-name="b5abc4aa-02ef-491b-ad35-bbd6cc8703b7" type="xs:int" />
+                  <xs:element name="date_complete" msprop:FriendlyName="date_complete" msprop:DbColumnName="date_complete" msprop:design-time-name="19f087d5-1b3d-493d-8f73-d5ea643f9a15" type="xs:dateTime" />
+                  <xs:element name="jour" msprop:FriendlyName="jour" msprop:DbColumnName="jour" msprop:design-time-name="224a40a9-f112-405f-965c-aac36f2e6356" type="xs:int" minOccurs="0" />
+                  <xs:element name="mois" msprop:FriendlyName="mois" msprop:DbColumnName="mois" msprop:design-time-name="da09fc6b-b0e6-4710-9a91-39af2906a601" type="xs:int" minOccurs="0" />
+                  <xs:element name="trimestre" msprop:FriendlyName="trimestre" msprop:DbColumnName="trimestre" msprop:design-time-name="75406061-fe87-4e79-a0ce-a8c7d0cb102a" type="xs:int" minOccurs="0" />
+                  <xs:element name="annee" msprop:FriendlyName="annee" msprop:DbColumnName="annee" msprop:design-time-name="3d6b03aa-9bd7-4f0f-bcb4-368c3fb009f7" type="xs:int" minOccurs="0" />
+                  <xs:element name="est_ferie" msprop:FriendlyName="est_ferie" msprop:DbColumnName="est_ferie" msprop:design-time-name="03a825d8-240f-448f-b26d-382bb47dc06a" type="xs:boolean" minOccurs="0" />
+                  <xs:element name="est_ouvrable" msprop:FriendlyName="est_ouvrable" msprop:DbColumnName="est_ouvrable" msprop:design-time-name="d6a0820f-4d82-4a92-8813-1c0199a4581a" type="xs:boolean" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Dim_Employe" msprop:DbTableName="Dim_Employe" msprop:FriendlyName="Dim_Employe" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="4346c6d8-3cb1-4c9f-895e-0f785ef5f36b">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="code_emp" msprop:FriendlyName="code_emp" msprop:DbColumnName="code_emp" msprop:design-time-name="5675ba3f-087c-4d24-add9-8c080279007f" type="xs:int" />
+                  <xs:element name="nom" msprop:FriendlyName="nom" msprop:DbColumnName="nom" msprop:design-time-name="fd35fb87-868d-4e73-bce1-b1371da77d89" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="prenom" msprop:FriendlyName="prenom" msprop:DbColumnName="prenom" msprop:design-time-name="7d45e68f-d073-42e6-b9a5-a464e0009ba5" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="nom_complet" msprop:FriendlyName="nom_complet" msprop:DbColumnName="nom_complet" msprop:design-time-name="129f0dca-6ff5-4b87-89b2-d023be001feb" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="200" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="service" msprop:FriendlyName="service" msprop:DbColumnName="service" msprop:design-time-name="18d0bbfa-07e8-4b6f-91a7-dae37654f61e" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="id_ville" msprop:FriendlyName="id_ville" msprop:DbColumnName="id_ville" msprop:design-time-name="178c69ab-b536-4d6f-b2f8-1578ec40d075" type="xs:int" minOccurs="0" />
+                  <xs:element name="ville" msprop:FriendlyName="ville" msprop:DbColumnName="ville" msprop:design-time-name="316ea60f-6a1f-4e4c-9b3f-6ef706fc1396" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="region" msprop:FriendlyName="region" msprop:DbColumnName="region" msprop:design-time-name="723082e2-2082-4bf9-80af-404aaaf53809" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="pays" msprop:FriendlyName="pays" msprop:DbColumnName="pays" msprop:design-time-name="0cde64da-f739-4773-a116-a84b5d8db289" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="sexe" msprop:FriendlyName="sexe" msprop:DbColumnName="sexe" msprop:design-time-name="02896345-e498-48ee-9440-19d00b154aec" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="profil_absence" msprop:FriendlyName="profil_absence" msprop:DbColumnName="profil_absence" msprop:design-time-name="db5aa571-799d-4abc-9522-3eb44cac05da" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_Fact_Absence" msprop:DbTableName="Fact_Absence" msprop:FriendlyName="Fact_Absence" msprop:TableType="Table" msprop:DbSchemaName="dbo" msprop:design-time-name="18d1711c-991a-4b46-a9cf-30a25b9a3cd1">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="id_fact_absence" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:FriendlyName="id_fact_absence" msprop:DbColumnName="id_fact_absence" msprop:design-time-name="ef3ca6ec-9fd1-48e9-9e25-9d2bc200fb40" type="xs:int" />
+                  <xs:element name="num_demande" msprop:FriendlyName="num_demande" msprop:DbColumnName="num_demande" msprop:design-time-name="89ae13b9-bbec-4aac-8974-5e6d206087e4" type="xs:int" />
+                  <xs:element name="code_emp" msprop:FriendlyName="code_emp" msprop:DbColumnName="code_emp" msprop:design-time-name="171e5a52-2b8a-4121-b757-a21e67e7ad15" type="xs:int" />
+                  <xs:element name="id_categorie" msprop:FriendlyName="id_categorie" msprop:DbColumnName="id_categorie" msprop:design-time-name="8b3d3441-0219-4a65-8ef2-7efadfa6226a" type="xs:int" />
+                  <xs:element name="id_date_demande" msprop:FriendlyName="id_date_demande" msprop:DbColumnName="id_date_demande" msprop:design-time-name="09190d04-7094-4e43-b4ce-4b76012289ab" type="xs:int" />
+                  <xs:element name="id_date_debut" msprop:FriendlyName="id_date_debut" msprop:DbColumnName="id_date_debut" msprop:design-time-name="879048f3-a4de-4bec-91f7-9b81eaa2c5b4" type="xs:int" />
+                  <xs:element name="id_date_fin" msprop:FriendlyName="id_date_fin" msprop:DbColumnName="id_date_fin" msprop:design-time-name="47f079bb-51bb-4e52-baf1-2986bd74ca2a" type="xs:int" />
+                  <xs:element name="date_demande" msprop:FriendlyName="date_demande" msprop:DbColumnName="date_demande" msprop:design-time-name="e98e41e2-d81a-4896-af19-188719799087" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="date_debut" msprop:FriendlyName="date_debut" msprop:DbColumnName="date_debut" msprop:design-time-name="78a9125c-4de1-4961-a89b-2be51fcbf1f3" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="date_fin" msprop:FriendlyName="date_fin" msprop:DbColumnName="date_fin" msprop:design-time-name="27bab901-f925-4e87-aad7-26125942cb45" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="status" msprop:FriendlyName="status" msprop:DbColumnName="status" msprop:design-time-name="649b78fa-ea73-4d43-8cdb-c09b13ffc0fd" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="nb_jour" msprop:FriendlyName="nb_jour" msprop:DbColumnName="nb_jour" msprop:design-time-name="a39c4a17-bfef-4a1e-b152-d98870ff75f4" type="xs:int" minOccurs="0" />
+                  <xs:element name="taux_absenteisme" msprop:FriendlyName="taux_absenteisme" msprop:DbColumnName="taux_absenteisme" msprop:design-time-name="72aae645-2f80-4cfe-8eee-3d03b1d93585" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:choice>
+        </xs:complexType>
+        <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Dim_Categorie" />
+          <xs:field xpath="id_categorie" />
+        </xs:unique>
+        <xs:unique name="dbo_Dim_Date_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Dim_Date" />
+          <xs:field xpath="id_date" />
+        </xs:unique>
+        <xs:unique name="dbo_Dim_Employe_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Dim_Employe" />
+          <xs:field xpath="code_emp" />
+        </xs:unique>
+        <xs:unique name="dbo_Fact_Absence_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_Fact_Absence" />
+          <xs:field xpath="id_fact_absence" />
+        </xs:unique>
+        <xs:keyref name="FK_Fact_Categorie" refer="Constraint1">
+          <xs:selector xpath=".//dbo_Fact_Absence" />
+          <xs:field xpath="id_categorie" />
+        </xs:keyref>
+        <xs:keyref name="FK_Fact_Date_Demande" refer="dbo_Dim_Date_Constraint1">
+          <xs:selector xpath=".//dbo_Fact_Absence" />
+          <xs:field xpath="id_date_demande" />
+        </xs:keyref>
+        <xs:keyref name="FK_Fact_Employee" refer="dbo_Dim_Employe_Constraint1">
+          <xs:selector xpath=".//dbo_Fact_Absence" />
+          <xs:field xpath="code_emp" />
+        </xs:keyref>
+        <xs:keyref name="FK_Fact_Date_Fin" refer="dbo_Dim_Date_Constraint1">
+          <xs:selector xpath=".//dbo_Fact_Absence" />
+          <xs:field xpath="id_date_fin" />
+        </xs:keyref>
+        <xs:keyref name="FK_Fact_Date_Debut" refer="dbo_Dim_Date_Constraint1">
+          <xs:selector xpath=".//dbo_Fact_Absence" />
+          <xs:field xpath="id_date_debut" />
+        </xs:keyref>
+      </xs:element>
+    </xs:schema>
+    <Absence_x0020_DW xmlns="" />
+  </Schema>
+</DataSourceView>

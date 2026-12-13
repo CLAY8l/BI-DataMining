@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rachi\\Documents\\M1 - S1\\Projects\\BI-DataMining\\AbsenceCube\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6FCE55EB-FF16-9334-7B51-4CD21C9EEC79}|AbsenceCube.dwproj|C:\\Users\\rachi\\Documents\\M1 - S1\\Projects\\BI-DataMining\\AbsenceCube\\Dim Date.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{6FCE55EB-FF16-9334-7B51-4CD21C9EEC79}|AbsenceCube.dwproj|solutionrelative:Dim Date.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FCE55EB-FF16-9334-7B51-4CD21C9EEC79}|AbsenceCube.dwproj|C:\\Users\\rachi\\Documents\\M1 - S1\\Projects\\BI-DataMining\\AbsenceCube\\Absence DW.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{6FCE55EB-FF16-9334-7B51-4CD21C9EEC79}|AbsenceCube.dwproj|solutionrelative:Absence DW.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dim Date.dim [Design]",
+              "DocumentMoniker": "C:\\Users\\rachi\\Documents\\M1 - S1\\Projects\\BI-DataMining\\AbsenceCube\\Dim Date.dim",
+              "RelativeDocumentMoniker": "Dim Date.dim",
+              "ToolTip": "C:\\Users\\rachi\\Documents\\M1 - S1\\Projects\\BI-DataMining\\AbsenceCube\\Dim Date.dim [Design]",
+              "RelativeToolTip": "Dim Date.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-13T10:52:51.266Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Absence DW.cube [Design]",
+              "DocumentMoniker": "C:\\Users\\rachi\\Documents\\M1 - S1\\Projects\\BI-DataMining\\AbsenceCube\\Absence DW.cube",
+              "RelativeDocumentMoniker": "Absence DW.cube",
+              "ToolTip": "C:\\Users\\rachi\\Documents\\M1 - S1\\Projects\\BI-DataMining\\AbsenceCube\\Absence DW.cube [Design]",
+              "RelativeToolTip": "Absence DW.cube [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-13T10:36:39.52Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
