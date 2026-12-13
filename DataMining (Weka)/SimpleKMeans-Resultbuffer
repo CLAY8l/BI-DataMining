@@ -1,0 +1,51 @@
+=== Run information ===
+
+Scheme:       weka.clusterers.SimpleKMeans -init 0 -max-candidates 100 -periodic-pruning 10000 -min-density 2.0 -t1 -1.25 -t2 -1.0 -N 3 -A "weka.core.EuclideanDistance -R first-last" -I 500 -num-slots 1 -S 10
+Relation:     Absence_Employees-1-weka.filters.unsupervised.attribute.Remove-R1-3-weka.filters.unsupervised.attribute.Standardize-weka.filters.unsupervised.attribute.Standardize-weka.filters.unsupervised.attribute.Standardize
+Instances:    550
+Attributes:   3
+              Total_Nb_Jour
+              Nb_Demandes
+              Taux_Absenteisme_Moyen
+Test mode:    evaluate on training data
+
+
+=== Clustering model (full training set) ===
+
+
+kMeans
+======
+
+Number of iterations: 8
+Within cluster sum of squared errors: 14.28226394846665
+
+Initial starting points (random):
+
+Cluster 0: -0.251651,0.587682,-1.114416
+Cluster 1: -0.796565,-0.863533,-0.036405
+Cluster 2: -0.628899,-0.467747,-0.483039
+
+Missing values globally replaced with mean/mode
+
+Final cluster centroids:
+                                      Cluster#
+Attribute                 Full Data          0          1          2
+                            (550.0)    (114.0)    (233.0)    (203.0)
+====================================================================
+Total_Nb_Jour                    -0     1.5366    -0.8583     0.1222
+Nb_Demandes                      -0     1.5771    -0.8681     0.1107
+Taux_Absenteisme_Moyen           -0     0.0768    -0.1497     0.1288
+
+
+
+
+Time taken to build model (full training data) : 0.02 seconds
+
+=== Model and evaluation on training set ===
+
+Clustered Instances
+
+0      114 ( 21%)
+1      233 ( 42%)
+2      203 ( 37%)
+
