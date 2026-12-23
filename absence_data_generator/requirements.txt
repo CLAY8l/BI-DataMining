@@ -59,7 +59,7 @@ pymupdf==2.1
 pymupdf4llm==2.1
 pymupdf_layout==2.1
 pyparsing==3.3.3
-pypdf==7.1.0
+pypdf==7.2.0
 Pyro4==4.82
 PySocks==1.7.1
 python-dateutil==2.9.0.post0
